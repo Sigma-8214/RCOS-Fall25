@@ -1,0 +1,4 @@
+- Name: Connor Slade
+- Photo: ![](https://avatars.githubusercontent.com/u/77396885?v=4)
+- Graduating Year: 2029
+- Project Area: Additive manufacturing
